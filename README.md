@@ -3,4 +3,4 @@
 Сайт салона красоты «Шамс», Екатеринбург, проспект Ленина, 79б.
 
 Статическая страница без сборки: `index.html`, фото в `img/`, шрифты в `fonts/`.
-https://nikitaamoev31-sudo.github.io/shams/
+https://shams-ekb.ru/
